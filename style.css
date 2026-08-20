@@ -5,7 +5,8 @@
 }
 
 body {
-    background-color: rgb(194, 191, 191);
+    background-color: rgb(235, 232, 232);
+display: flex;
 
 }
 p{
@@ -16,6 +17,7 @@ margin-bottom: 15px;
 }
 
 .Card {
+
     padding: 15px;
     border-radius: 15px;
     margin: 50px;
@@ -28,6 +30,7 @@ margin-bottom: 15px;
     /* padding: 12px; */
     width: 100%;
 }
+
 .img2 {
     /* margin: 5px 5px; */
     padding:5px ;
@@ -42,4 +45,23 @@ margin-bottom: 15px;
     border-radius: 70px;
     font-size: smaller;
     color: rgb(201, 76, 218);
+    
+}
+#Editor {
+    background-color: rgb(215, 255, 218);
+    width: fit-content;
+    padding: 9px 18px 9px;
+    border-radius: 70px;
+    font-size: smaller;
+    color: rgb(59, 158, 67);
+    
+}
+#des {
+    background-color: rgb(203, 236, 252);
+    width: fit-content;
+    padding: 9px 18px 9px;
+    border-radius: 70px;
+    font-size: smaller;
+    color: rgb(85, 143, 218);
+    
 }
